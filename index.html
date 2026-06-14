@@ -210,7 +210,6 @@
       if (dx/dist >  0.5) dir += 'W';
       if (dx/dist < -0.5) dir += 'E';
       setSprite(dir, frameCount);
-      el.style.transform = (dx > 0) ? 'scaleX(-1)' : 'scaleX(1)';
       posX -= (dx/dist)*speed;
       posY -= (dy/dist)*speed;
       posX = Math.min(Math.max(16,posX), window.innerWidth-16);
