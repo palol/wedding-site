@@ -125,5 +125,65 @@
 
 <p><small>Made with love. No cookies. No tracking. Last updated: June 13, 2026.</small></p>
 
+<style>.px-cat{position:fixed;image-rendering:pixelated;pointer-events:none;z-index:9999;}</style>
+
+<script>
+(()=>{
+const CP={D:'#3D2B1F',B:'#FFF5DC',P:'#8B6347',E:'#4A90D9',N:'#D98080',T:'#C8A070'};
+const RB={D:'#2A3D4A',B:'#9BB5C8',P:'#6A8FA8',E:'#5DAD6F',N:'#C89090',T:'#7A9DB5'};
+const F=[
+  ['....DD..........','...DBBD.........','..DBBBBD........','.DBBEBBD........','.DBBNNBD........','.DDDBBBD........','..DBBBBBBBD.....','..DBBBBBBBBD....','.DBBBBBBBBBBDTTT','.DBBBBBBBBBBBD..','..DBBBBBBBBBD...','..DPBDDDDBPD....','...DPPDDPPD.....','....PP..PP......','................','................'],
+  ['....DD..........','...DBBD.........','..DBBBBD........','.DBBEBBD........','.DBBNNBD........','.DDDBBBD........','..DBBBBBBBD.....','..DBBBBBBBBD....','.DBBBBBBBBBBDTTT','.DBBBBBBBBBBBD..','..DBBBBBBBBBD...','..DPBDDDDBPD....','...DPPDDDD......','....PP..P.......','..........P.....','................'],
+  ['....DD..........','...DBBD.........','..DBBBBD........','.DBBEBBD........','.DBBNNBD........','.DDDBBBD........','..DBBBBBBBD.....','..DBBBBBBBBD....','.DBBBBBBBBBBDTTT','.DBBBBBBBBBBBD..','..DBBBBBBBBBD...','..DPBDDDDBPD....','...DPPDDPPD.....','....PP..PP......','................','................'],
+  ['....DD..........','...DBBD.........','..DBBBBD........','.DBBEBBD........','.DBBNNBD........','.DDDBBBD........','..DBBBBBBBD.....','..DBBBBBBBBD....','.DBBBBBBBBBBDTTT','.DBBBBBBBBBBBD..','..DBBBBBBBBBD...','..DPBDDDDBPD....','...DDDPPPPD.....','....PP..PP......','....P...........','................'],
+];
+const SC=3,W=16,H=16;
+function draw(canvas,frame,pal){
+  const ctx=canvas.getContext('2d');
+  ctx.clearRect(0,0,canvas.width,canvas.height);
+  frame.forEach((row,r)=>[...row].forEach((ch,c)=>{
+    if(ch!=='.'&&pal[ch]){ctx.fillStyle=pal[ch];ctx.fillRect(c*SC,r*SC,SC,SC);}
+  }));
+}
+function makeCat(pal,sx,sy,spd){
+  const el=document.createElement('canvas');
+  el.width=W*SC;el.height=H*SC;el.className='px-cat';
+  document.body.appendChild(el);
+  const cat={el,pal,x:sx,y:sy,tx:sx,ty:sy,spd,fr:0,ft:0,fd:110,right:true,moving:false};
+  place(cat);draw(el,F[0],pal);return cat;
+}
+function place(c){
+  c.el.style.left=Math.round(c.x)+'px';
+  c.el.style.top=Math.round(c.y)+'px';
+  c.el.style.transform=c.right?'scaleX(1)':'scaleX(-1)';
+}
+const cats=[
+  makeCat(CP,60,window.innerHeight-80,1.7),
+  makeCat(RB,130,window.innerHeight-80,2.3),
+];
+document.addEventListener('click',e=>{
+  cats.forEach(c=>{
+    c.tx=e.clientX-(W*SC)/2;
+    c.ty=e.clientY-(H*SC)/2;
+    c.right=(c.tx-c.x)>=0;
+    c.moving=true;
+  });
+});
+let last=null;
+(function tick(ts){
+  requestAnimationFrame(tick);
+  const dt=last?ts-last:16;last=ts;
+  cats.forEach(c=>{
+    if(!c.moving)return;
+    const dx=c.tx-c.x,dy=c.ty-c.y,d=Math.hypot(dx,dy);
+    if(d<c.spd*1.5){c.x=c.tx;c.y=c.ty;c.moving=false;c.fr=0;draw(c.el,F[0],c.pal);place(c);return;}
+    c.x+=dx/d*c.spd;c.y+=dy/d*c.spd;c.right=dx>=0;
+    if((c.ft+=dt)>=c.fd){c.ft-=c.fd;c.fr=(c.fr+1)%F.length;draw(c.el,F[c.fr],c.pal);}
+    place(c);
+  });
+})(0);
+})();
+</script>
+
 </body>
 </html>
