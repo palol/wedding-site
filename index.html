@@ -13,6 +13,7 @@
       font-size: 1.1rem;
       line-height: 1.6;
       word-wrap: break-word;
+      cursor: pointer;
     }
     a { word-break: break-all; }
   </style>
@@ -241,11 +242,14 @@
   const cat1 = makeNeko(CREAM_B64,  80, window.innerHeight - 80, 10);
   const cat2 = makeNeko(RBLUE_B64, 130, window.innerHeight - 80,  8);
 
-  document.addEventListener('click', function(e) {
-    // Send cats to slightly offset positions so they don't overlap
-    cat1.setTarget(e.clientX - 20, e.clientY);
-    cat2.setTarget(e.clientX + 20, e.clientY);
-  });
+  function handleTap(e) {
+    const x = e.clientX !== undefined ? e.clientX : e.changedTouches[0].clientX;
+    const y = e.clientY !== undefined ? e.clientY : e.changedTouches[0].clientY;
+    cat1.setTarget(x - 20, y);
+    cat2.setTarget(x + 20, y);
+  }
+  document.addEventListener('click', handleTap);
+  document.addEventListener('touchend', function(e) { e.preventDefault(); handleTap(e); });
 })();
 </script>
 </body>
