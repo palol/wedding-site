@@ -153,7 +153,7 @@
 
   function makeNeko(gifB64, startX, startY, speed) {
     const el = document.createElement('div');
-    el.style.cssText = 'width:32px;height:32px;position:fixed;pointer-events:none;image-rendering:pixelated;z-index:2147483647;';
+    el.style.cssText = 'width:32px;height:32px;position:fixed;pointer-events:none;image-rendering:pixelated;z-index:2147483647;background-size:256px 128px;';
     el.style.backgroundImage = 'url(data:image/png;base64,' + gifB64 + ')';
     document.body.appendChild(el);
 
