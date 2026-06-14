@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Paolo Gabriel & Stephanie Martin//Wedding//EN
+BEGIN:VEVENT
+UID:wedding-paologabriel-stephaniemartin-20261212@paologabriel.com
+DTSTAMP:20260613T000000Z
+DTSTART;TZID=America/Los_Angeles:20261212T153000
+DTEND;TZID=America/Los_Angeles:20261213T010000
+SUMMARY:Paolo & Stephanie's Wedding Celebration
+DESCRIPTION:Breaking of bread and ceremonial dancing. Kids welcome until sunset.
+LOCATION:Thee Stork Club\, 2330 Telegraph Ave\, Oakland\, CA 94612
+URL:https://stephanie.paologabriel.com
+END:VEVENT
+END:VCALENDAR
