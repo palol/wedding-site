@@ -14,8 +14,28 @@
       line-height: 1.6;
       word-wrap: break-word;
       cursor: pointer;
+      background-color: #1e0808;
+      color: #f0e6d3;
     }
-    a { word-break: break-all; }
+    h1, h2, h3 { color: #e8c4a0; }
+    a { color: #c97b5a; word-break: break-all; }
+    a:hover { color: #e8a882; }
+    hr { border-color: #5c1a1a; }
+    summary { color: #e8c4a0; }
+    img.photo {
+      width: 100%;
+      max-width: 600px;
+      height: auto;
+      display: block;
+      margin: 1rem auto;
+      border: 2px solid #5c1a1a;
+    }
+    figcaption {
+      text-align: center;
+      font-size: 0.9rem;
+      color: #c97b5a;
+      margin-bottom: 1.5rem;
+    }
   </style>
 </head>
 <body>
@@ -111,7 +131,14 @@
 <hr>
 
 <h2 id="our-story">Our Story</h2>
-<p>[Coming soon.]</p>
+<figure>
+  <img class="photo" src="img/fake-married.jpg" alt="Paolo and Stephanie at a fake wedding ceremony">
+  <figcaption>The time we got fake married.</figcaption>
+</figure>
+<figure>
+  <img class="photo" src="img/collab-art.jpg" alt="Collaborative art piece by Paolo and Stephanie">
+  <figcaption>A collaborative piece.</figcaption>
+</figure>
 
 <hr>
 
