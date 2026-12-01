@@ -32,6 +32,13 @@
     .mix { margin: 1.25rem 0; }
     .mix p { margin: 0.3rem 0; }
     .muted { color: #c97b5a; font-size: 0.9rem; }
+    .tablewrap { overflow-x: auto; }
+    table { border-collapse: collapse; width: 100%; font-size: 0.95rem; }
+    th, td { text-align: left; padding: 0.35rem 0.5rem; border-bottom: 1px solid #5c1a1a; vertical-align: top; }
+    th { color: #e8c4a0; border-bottom: 2px solid #5c1a1a; }
+    td.num { color: #c97b5a; }
+    td.mvmt { color: #c97b5a; white-space: nowrap; }
+    tr:last-child td { border-bottom: none; }
     ul { margin: 0.4rem 0 1.2rem; }
   </style>
 </head>
@@ -61,84 +68,73 @@
 <hr>
 
 <h2>The playlist</h2>
-<p>Fifty-eight tracks, in order, by movement. Artist, title.</p>
+<p>Fifty-eight guest-submitted songs, in order. Artist, title, movement, and a listen link.</p>
 
-<h3>Movement 1, 7 tracks</h3>
-<ul>
-  <li>Vance Joy, Riptide</li>
-  <li>Tina Turner, What's Love Got to Do with It</li>
-  <li>The Jackson 5, I'll Be There</li>
-  <li>Lionel Richie, Endless Love</li>
-  <li>Queen, Bohemian Rhapsody</li>
-  <li>Elton John, Tiny Dancer</li>
-  <li>The Hooters, And We Danced</li>
-</ul>
-<h3>Movement 2, 10 tracks</h3>
-<ul>
-  <li>The Killers, Mr. Brightside</li>
-  <li>Fall Out Boy, Sugar, We're Goin Down</li>
-  <li>Yeah Yeah Yeahs, Heads Will Roll</li>
-  <li>Walk the Moon, Shut Up and Dance</li>
-  <li>Lorna Shore, To the Hellfire</li>
-  <li>Michael Jackson, Thriller</li>
-  <li>Whitney Houston, I Wanna Dance with Somebody</li>
-  <li>Prince, 17 Days</li>
-  <li>Fatboy Slim, Praise You</li>
-  <li>Queen, Don't Stop Me Now</li>
-</ul>
-<h3>Movement 3, 10 tracks</h3>
-<ul>
-  <li>ABBA, Dancing Queen</li>
-  <li>Bee Gees, Stayin' Alive</li>
-  <li>Chic, Good Times</li>
-  <li>Jungle, Casio</li>
-  <li>Bad Bunny, Nuevayol</li>
-  <li>Junior Senior, Move Your Feet</li>
-  <li>Lipps Inc, Funkytown</li>
-  <li>Vulfmon, Disco Snails (feat. Zachary Barker)</li>
-  <li>Earth, Wind & Fire, September</li>
-  <li>Soft Cell, Tainted Love</li>
-</ul>
-<h3>Movement 4, 5 tracks</h3>
-<ul>
-  <li>Marcia Griffiths, Electric Boogie</li>
-  <li>Los del Rio, Macarena</li>
-  <li>DJ Casper, Cha Cha Slide</li>
-  <li>Todrick Hall, Nails Hair Hips Heels</li>
-  <li>Cupid, Cupid Shuffle</li>
-</ul>
-<h3>Movement 5, 17 tracks</h3>
-<ul>
-  <li>Kesha, TiK ToK</li>
-  <li>Bad Bunny, Titi Me Preguntó</li>
-  <li>Macklemore, Thrift Shop</li>
-  <li>Lil Jon, Get Low</li>
-  <li>Shakira, Hips Don't Lie</li>
-  <li>Soul Legend, SEX IS GOOD BUT HAVE U EVER</li>
-  <li>Kesha, We R Who We R</li>
-  <li>Katy Perry, California Gurls</li>
-  <li>Avicii, Levels</li>
-  <li>Don Omar, Danza Kuduro</li>
-  <li>Pitbull, Timber</li>
-  <li>Timmy Trumpet, Freaks</li>
-  <li>Baaghi 2, Kala Chashma</li>
-  <li>VST and Co, Awitin Mo Isasayaw Ko</li>
-  <li>La Bouche, Be My Lover</li>
-  <li>Cascada, Everytime We Touch</li>
-  <li>Sub Focus, On & On</li>
-</ul>
-<h3>Movement 6, 9 tracks</h3>
-<ul>
-  <li>Flight Facilities, Trouble</li>
-  <li>SG Lewis, Aura</li>
-  <li>Party Pupils, Everybody Dance</li>
-  <li>Aaron Hibell, Morning Light</li>
-  <li>SOFI TUKKER, Throw Some Ass</li>
-  <li>PAWSA, Too Cool to Be Careless</li>
-  <li>Stardust, Music Sounds Better with You</li>
-  <li>Hot Chip, Ready for the Floor</li>
-  <li>LCD Soundsystem, Dance Yrself Clean</li>
-</ul>
+<div class="tablewrap">
+<table>
+<thead><tr><th>#</th><th>Mvmt</th><th>Artist</th><th>Title</th><th></th></tr></thead>
+<tbody>
+<tr><td class="num">1</td><td class="mvmt">M1</td><td>Vance Joy</td><td>Riptide</td><td><a href="https://www.youtube.com/watch?v=uJ_1HMAGb4k">Listen</a></td></tr>
+<tr><td class="num">2</td><td class="mvmt">M1</td><td>Tina Turner</td><td>What's Love Got to Do with It</td><td><a href="https://www.youtube.com/watch?v=oGpFcHTxjZs">Listen</a></td></tr>
+<tr><td class="num">3</td><td class="mvmt">M1</td><td>The Jackson 5</td><td>I'll Be There</td><td><a href="https://www.youtube.com/watch?v=kBhSh7y_IkM">Listen</a></td></tr>
+<tr><td class="num">4</td><td class="mvmt">M1</td><td>Lionel Richie</td><td>Endless Love</td><td><a href="https://www.youtube.com/watch?v=fAJlqNJYmIs">Listen</a></td></tr>
+<tr><td class="num">5</td><td class="mvmt">M1</td><td>Queen</td><td>Bohemian Rhapsody</td><td><a href="https://www.youtube.com/watch?v=fJ9rUzIMcZQ">Listen</a></td></tr>
+<tr><td class="num">6</td><td class="mvmt">M1</td><td>Elton John</td><td>Tiny Dancer</td><td><a href="https://www.youtube.com/watch?v=yYcyacLRPNs">Listen</a></td></tr>
+<tr><td class="num">7</td><td class="mvmt">M1</td><td>The Hooters</td><td>And We Danced</td><td><a href="https://www.youtube.com/watch?v=zB1Q-PfUvN0">Listen</a></td></tr>
+<tr><td class="num">8</td><td class="mvmt">M2</td><td>The Killers</td><td>Mr. Brightside</td><td><a href="https://www.youtube.com/watch?v=gGdGFtwCNBE">Listen</a></td></tr>
+<tr><td class="num">9</td><td class="mvmt">M2</td><td>Fall Out Boy</td><td>Sugar, We're Goin Down</td><td><a href="https://www.youtube.com/watch?v=uhG-vLZrb-g">Listen</a></td></tr>
+<tr><td class="num">10</td><td class="mvmt">M2</td><td>Yeah Yeah Yeahs</td><td>Heads Will Roll</td><td><a href="https://www.youtube.com/watch?v=auzfTPp4moA">Listen</a></td></tr>
+<tr><td class="num">11</td><td class="mvmt">M2</td><td>Walk the Moon</td><td>Shut Up and Dance</td><td><a href="https://www.youtube.com/watch?v=6JCLY0Rlx6Q">Listen</a></td></tr>
+<tr><td class="num">12</td><td class="mvmt">M2</td><td>Lorna Shore</td><td>To the Hellfire</td><td><a href="https://www.youtube.com/watch?v=qyYmS_iBcy4">Listen</a></td></tr>
+<tr><td class="num">13</td><td class="mvmt">M2</td><td>Michael Jackson</td><td>Thriller</td><td><a href="https://www.youtube.com/watch?v=sOnqjkJTMaA">Listen</a></td></tr>
+<tr><td class="num">14</td><td class="mvmt">M2</td><td>Whitney Houston</td><td>I Wanna Dance with Somebody</td><td><a href="https://www.youtube.com/watch?v=eH3giaIzONA">Listen</a></td></tr>
+<tr><td class="num">15</td><td class="mvmt">M2</td><td>Prince</td><td>17 Days</td><td><a href="https://www.youtube.com/watch?v=elSVkhkHSvE">Listen</a></td></tr>
+<tr><td class="num">16</td><td class="mvmt">M2</td><td>Fatboy Slim</td><td>Praise You</td><td><a href="https://www.youtube.com/watch?v=LiXg_70rMeM">Listen</a></td></tr>
+<tr><td class="num">17</td><td class="mvmt">M2</td><td>Queen</td><td>Don't Stop Me Now</td><td><a href="https://www.youtube.com/watch?v=HgzGwKwLmgM">Listen</a></td></tr>
+<tr><td class="num">18</td><td class="mvmt">M3</td><td>ABBA</td><td>Dancing Queen</td><td><a href="https://www.youtube.com/watch?v=xFrGuyw1V8s">Listen</a></td></tr>
+<tr><td class="num">19</td><td class="mvmt">M3</td><td>Bee Gees</td><td>Stayin' Alive</td><td><a href="https://www.youtube.com/watch?v=I_izvAbhExY">Listen</a></td></tr>
+<tr><td class="num">20</td><td class="mvmt">M3</td><td>Chic</td><td>Good Times</td><td><a href="https://www.youtube.com/watch?v=O3_ua2bdx4w">Listen</a></td></tr>
+<tr><td class="num">21</td><td class="mvmt">M3</td><td>Jungle</td><td>Casio</td><td><a href="https://www.youtube.com/watch?v=7nJRGARveVc">Listen</a></td></tr>
+<tr><td class="num">22</td><td class="mvmt">M3</td><td>Bad Bunny</td><td>Nuevayol</td><td><a href="https://www.youtube.com/watch?v=KU5V5WZVcVE">Listen</a></td></tr>
+<tr><td class="num">23</td><td class="mvmt">M3</td><td>Junior Senior</td><td>Move Your Feet</td><td><a href="https://www.youtube.com/watch?v=SPlQpGeTbIE">Listen</a></td></tr>
+<tr><td class="num">24</td><td class="mvmt">M3</td><td>Lipps Inc</td><td>Funkytown</td><td><a href="https://www.youtube.com/watch?v=irBk_usA5gs">Listen</a></td></tr>
+<tr><td class="num">25</td><td class="mvmt">M3</td><td>Vulfmon</td><td>Disco Snails (feat. Zachary Barker)</td><td><a href="https://www.youtube.com/watch?v=oAZBKlVSLkU">Listen</a></td></tr>
+<tr><td class="num">26</td><td class="mvmt">M3</td><td>Earth, Wind &amp; Fire</td><td>September</td><td><a href="https://www.youtube.com/watch?v=Gs069dndIYk">Listen</a></td></tr>
+<tr><td class="num">27</td><td class="mvmt">M3</td><td>Soft Cell</td><td>Tainted Love</td><td><a href="https://www.youtube.com/watch?v=XZVpR3Pk-r8">Listen</a></td></tr>
+<tr><td class="num">28</td><td class="mvmt">M4</td><td>Marcia Griffiths</td><td>Electric Boogie</td><td><a href="https://www.youtube.com/watch?v=1vF84LABHm0">Listen</a></td></tr>
+<tr><td class="num">29</td><td class="mvmt">M4</td><td>Los del Rio</td><td>Macarena</td><td><a href="https://www.youtube.com/watch?v=zWaymcVmJ-A">Listen</a></td></tr>
+<tr><td class="num">30</td><td class="mvmt">M4</td><td>DJ Casper</td><td>Cha Cha Slide</td><td><a href="https://www.youtube.com/watch?v=wZv62ShoStY">Listen</a></td></tr>
+<tr><td class="num">31</td><td class="mvmt">M4</td><td>Todrick Hall</td><td>Nails Hair Hips Heels</td><td><a href="https://www.youtube.com/watch?v=TQ04gPb4LlY">Listen</a></td></tr>
+<tr><td class="num">32</td><td class="mvmt">M4</td><td>Cupid</td><td>Cupid Shuffle</td><td><a href="https://www.youtube.com/watch?v=uPna1dIeUHQ">Listen</a></td></tr>
+<tr><td class="num">33</td><td class="mvmt">M5</td><td>Kesha</td><td>TiK ToK</td><td><a href="https://www.youtube.com/watch?v=iP6XpLQM2Cs">Listen</a></td></tr>
+<tr><td class="num">34</td><td class="mvmt">M5</td><td>Bad Bunny</td><td>Titi Me Preguntó</td><td><a href="https://www.youtube.com/watch?v=Cr8K88UcO0s">Listen</a></td></tr>
+<tr><td class="num">35</td><td class="mvmt">M5</td><td>Macklemore</td><td>Thrift Shop</td><td><a href="https://www.youtube.com/watch?v=QK8mJJJvaes">Listen</a></td></tr>
+<tr><td class="num">36</td><td class="mvmt">M5</td><td>Lil Jon</td><td>Get Low</td><td><a href="https://www.youtube.com/watch?v=IYH7_GzP4Tg">Listen</a></td></tr>
+<tr><td class="num">37</td><td class="mvmt">M5</td><td>Shakira</td><td>Hips Don't Lie</td><td><a href="https://www.youtube.com/watch?v=DUT5rEU6pqM">Listen</a></td></tr>
+<tr><td class="num">38</td><td class="mvmt">M5</td><td>Soul Legend</td><td>SEX IS GOOD BUT HAVE U EVER</td><td><a href="https://www.youtube.com/watch?v=5RFr6k4pdaw">Listen</a></td></tr>
+<tr><td class="num">39</td><td class="mvmt">M5</td><td>Kesha</td><td>We R Who We R</td><td><a href="https://www.youtube.com/watch?v=mXvmSaE0JXA">Listen</a></td></tr>
+<tr><td class="num">40</td><td class="mvmt">M5</td><td>Katy Perry</td><td>California Gurls</td><td><a href="https://www.youtube.com/watch?v=F57P9C4SAW4">Listen</a></td></tr>
+<tr><td class="num">41</td><td class="mvmt">M5</td><td>Avicii</td><td>Levels</td><td><a href="https://www.youtube.com/watch?v=_ovdm2yX4MA">Listen</a></td></tr>
+<tr><td class="num">42</td><td class="mvmt">M5</td><td>Don Omar</td><td>Danza Kuduro</td><td><a href="https://www.youtube.com/watch?v=7zp1TbLFPp8">Listen</a></td></tr>
+<tr><td class="num">43</td><td class="mvmt">M5</td><td>Pitbull</td><td>Timber</td><td><a href="https://www.youtube.com/watch?v=hHUbLv4ThOo">Listen</a></td></tr>
+<tr><td class="num">44</td><td class="mvmt">M5</td><td>Timmy Trumpet</td><td>Freaks</td><td><a href="https://www.youtube.com/watch?v=HH5N2vGPhYs">Listen</a></td></tr>
+<tr><td class="num">45</td><td class="mvmt">M5</td><td>Baaghi 2</td><td>Kala Chashma</td><td><a href="https://www.youtube.com/watch?v=4WRJHbL4dAk">Listen</a></td></tr>
+<tr><td class="num">46</td><td class="mvmt">M5</td><td>VST and Co</td><td>Awitin Mo Isasayaw Ko</td><td><a href="https://www.youtube.com/watch?v=CAHsClyYRt8">Listen</a></td></tr>
+<tr><td class="num">47</td><td class="mvmt">M5</td><td>La Bouche</td><td>Be My Lover</td><td><a href="https://www.youtube.com/watch?v=ViP87WipSm0">Listen</a></td></tr>
+<tr><td class="num">48</td><td class="mvmt">M5</td><td>Cascada</td><td>Everytime We Touch</td><td><a href="https://www.youtube.com/watch?v=pgkUhKsQRVA">Listen</a></td></tr>
+<tr><td class="num">49</td><td class="mvmt">M5</td><td>Sub Focus</td><td>On &amp; On</td><td><a href="https://www.youtube.com/watch?v=DNEdnKq9Hj0">Listen</a></td></tr>
+<tr><td class="num">50</td><td class="mvmt">M6</td><td>Flight Facilities</td><td>Trouble</td><td><a href="https://www.youtube.com/watch?v=lxecEAayvbQ">Listen</a></td></tr>
+<tr><td class="num">51</td><td class="mvmt">M6</td><td>SG Lewis</td><td>Aura</td><td><a href="https://www.youtube.com/watch?v=XIlAZJAOo_c">Listen</a></td></tr>
+<tr><td class="num">52</td><td class="mvmt">M6</td><td>Party Pupils</td><td>Everybody Dance</td><td><a href="https://www.youtube.com/watch?v=xEYTY-lMon4">Listen</a></td></tr>
+<tr><td class="num">53</td><td class="mvmt">M6</td><td>Aaron Hibell</td><td>Morning Light</td><td><a href="https://www.youtube.com/watch?v=OvZ15PWLTOo">Listen</a></td></tr>
+<tr><td class="num">54</td><td class="mvmt">M6</td><td>SOFI TUKKER</td><td>Throw Some Ass</td><td><a href="https://www.youtube.com/watch?v=nRpCivrtmXM">Listen</a></td></tr>
+<tr><td class="num">55</td><td class="mvmt">M6</td><td>PAWSA</td><td>Too Cool to Be Careless</td><td><a href="https://www.youtube.com/watch?v=LhxjP0hsQE8">Listen</a></td></tr>
+<tr><td class="num">56</td><td class="mvmt">M6</td><td>Stardust</td><td>Music Sounds Better with You</td><td><a href="https://www.youtube.com/watch?v=FQlAEiCb8m0">Listen</a></td></tr>
+<tr><td class="num">57</td><td class="mvmt">M6</td><td>Hot Chip</td><td>Ready for the Floor</td><td><a href="https://www.youtube.com/watch?v=Ah_QkwK4FY8">Listen</a></td></tr>
+<tr><td class="num">58</td><td class="mvmt">M6</td><td>LCD Soundsystem</td><td>Dance Yrself Clean</td><td><a href="https://www.youtube.com/watch?v=9ZNkPA_zUd4">Listen</a></td></tr>
+</tbody>
+</table>
+</div>
 
 <hr>
 
