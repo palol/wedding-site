@@ -31,6 +31,9 @@
     }
     .mix { margin: 1.25rem 0; }
     .mix p { margin: 0.3rem 0; }
+    .mix-analysis { margin: 1rem 0; }
+    .mix-analysis img { display: block; width: 100%; height: auto; }
+    .mix-analysis figcaption { margin-top: 0.6rem; }
     .muted { color: #c97b5a; font-size: 0.9rem; }
     .tablewrap { overflow-x: auto; }
     table { border-collapse: collapse; width: 100%; font-size: 0.95rem; }
@@ -64,6 +67,19 @@
   <p><strong>Extended DJ Mix</strong>: 3 hours 42 minutes, <span class="muted">267 MB</span></p>
   <p><a href="https://github.com/palol/wedding-site/releases/download/music-12-12/party-12-12-extended-dj-mix.mp3" download>Download</a></p>
 </div>
+
+<hr>
+
+<section aria-labelledby="mix-analysis-title">
+  <h2 id="mix-analysis-title">The shape of the mix</h2>
+  <p>A Mel spectrogram of the 3:42:31 Extended DJ Mix. It shows how the balance of bass, mids, and highs changes across six movements.</p>
+  <figure class="mix-analysis">
+    <img src="/img/extended-mix-spectrogram.png" width="2340" height="1260" loading="lazy" decoding="async" alt="Three aligned charts: a six-movement timeline with track entries, a spectrogram of relative energy by frequency, and a sub-bass-to-midrange ratio over time.">
+    <figcaption>
+      The top ticks mark 58 track entries. Darker colors in the middle panel mean more energy. The bottom trace compares 20&ndash;60 Hz with 400&ndash;2,000 Hz. <a href="/img/extended-mix-spectrogram.png">View full-size chart</a>.
+    </figcaption>
+  </figure>
+</section>
 
 <hr>
 
