@@ -31,6 +31,9 @@
     }
     .mix { margin: 1.25rem 0; }
     .mix p { margin: 0.3rem 0; }
+    .mix-analysis { margin: 1rem 0; }
+    .mix-analysis img { display: block; width: 100%; height: auto; }
+    .mix-analysis figcaption { margin-top: 0.6rem; }
     .muted { color: #c97b5a; font-size: 0.9rem; }
     .tablewrap { overflow-x: auto; }
     table { border-collapse: collapse; width: 100%; font-size: 0.95rem; }
@@ -64,6 +67,20 @@
   <p><strong>Extended DJ Mix</strong>: 3 hours 42 minutes, <span class="muted">267 MB</span></p>
   <p><a href="https://github.com/palol/wedding-site/releases/download/music-12-12/party-12-12-extended-dj-mix.mp3" download>Download</a></p>
 </div>
+
+<hr>
+
+<section aria-labelledby="mix-analysis-title">
+  <h2 id="mix-analysis-title">The shape of the mix</h2>
+  <p>A Mel spectrogram of the 3:42:31 Extended DJ Mix. It shows how the balance of bass, mids, and highs changes across six movements.</p>
+  <figure class="mix-analysis">
+    <img src="/img/extended-mix-spectrogram.png" width="2340" height="1260" loading="lazy" decoding="async" alt="Three aligned charts: a six-movement timeline with track entries, a spectrogram of relative energy by frequency, and a sub-bass-to-midrange ratio over time.">
+    <figcaption>
+      <p><strong>Figure 1. Spectral evolution of the Extended DJ Mix (3:42:31).</strong> The upper ribbon marks six movements and 58 track entries. The middle panel shows relative spectral power over time on a Mel frequency scale, with darker colors indicating higher power. The lower trace compares sub-bass (20&ndash;60 Hz) with midrange (400&ndash;2,000 Hz). The median ratio rises across successive movements, from &minus;13.5 dB during dinner to &minus;0.5 dB in the closing electronic set. This indicates a shift toward sub-bass relative to the midrange, not a change in overall loudness. By last call, the bass is doing what the dinner music did three hours earlier: giving everyone a reason to stay in the room.</p>
+      <a href="/img/extended-mix-spectrogram.png">View full-size chart</a>.
+    </figcaption>
+  </figure>
+</section>
 
 <hr>
 
